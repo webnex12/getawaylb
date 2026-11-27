@@ -116,6 +116,15 @@
       .sort{margin-left:0}
     }
   </style>
+  <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>
+  window.OneSignalDeferred = window.OneSignalDeferred || [];
+  OneSignalDeferred.push(async function(OneSignal) {
+    await OneSignal.init({
+      appId: "fb487172-98fb-4ecb-92df-326ef3016306",
+    });
+  });
+</script>
 </head>
 <body>
   <div class="container">
